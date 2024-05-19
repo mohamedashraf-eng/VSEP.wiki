@@ -1,1 +1,1 @@
-Copyrights (c) 2024 VehiSync Wx GPL3.0
+Copyrights (c) 2024 VehiSync Wx GPL-3.0
