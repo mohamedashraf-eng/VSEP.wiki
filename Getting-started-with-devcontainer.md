@@ -71,5 +71,5 @@
 
 ------  
 
-### This tutorial is copied from `https://github.com/autosarzs/Dev/wiki/Developing-with-Devcontainers` 
-Thanks to Mustafa Bahaa
+### This tutorial is copied from https://github.com/autosarzs/Dev/wiki/Developing-with-Devcontainers
+`Thanks to Mustafa Bahaa`
